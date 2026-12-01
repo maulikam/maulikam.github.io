@@ -73,7 +73,7 @@ def privacy(game):
 <h2>What stays on your device</h2>
 <p>Your progress, settings, hint coins and a short diagnostic log are saved in the game's own storage on your device. They are not sent to us. Deleting the game deletes them.</p>
 <h2>Advertising (Google AdMob)</h2>
-<p>The game shows ads from Google AdMob: a full-screen ad between some levels, and an optional ad you can choose to watch for a free hint coin. Ads never appear in the middle of a puzzle. To show and measure ads, Google may collect information from your device, such as:</p>
+<p>The game shows ads from Google AdMob: a full-screen ad after you finish a level, and optional ads you can choose to watch for rewards (a free hint coin, double the coins from a win, or a free coin in the shop). Ads never appear in the middle of a puzzle. To show and measure ads, Google may collect information from your device, such as:</p>
 <ul>
 <li>your device's advertising identifier (IDFA), only if you allow tracking when iOS asks;</li>
 <li>IP address and the approximate location derived from it;</li>
@@ -110,7 +110,7 @@ def support(game):
 <h2>My progress</h2>
 <p>Progress is saved on your device. Deleting the game deletes it, and it does not move between devices.</p>
 <h2>Ads</h2>
-<p>Ads appear only between levels, never during a puzzle. The Remove Ads purchase turns off the ads between levels; the optional "watch an ad for a free coin" button stays available only if you choose to use it. To change your ad privacy choices, open the game's Settings and tap "Privacy choices".</p>
+<p>Ads appear only between levels, never during a puzzle. The Remove Ads purchase turns off the ads between levels; the optional "watch an ad" reward buttons (free coin, double coins) stay available only if you choose to use them. To change your ad privacy choices, open the game's Settings and tap "Privacy choices".</p>
 <h2>Purchases</h2>
 <p>Purchases are made through Apple. For refunds, use <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If you bought Remove Ads on another device or reinstalled the game, tap Restore Purchases in the game's Settings or Store. If a coin pack did not arrive, restart the game while online; if it is still missing, write to us with the date of purchase.</p>
 <h2>Language</h2>
