@@ -48,7 +48,7 @@ p,li{margin:0 0 12px}.soft{color:var(--soft)}a{color:var(--accent)}nav{margin:0 
 <li><b>Place lookups.</b> To pin a place on the map or show its hours, the app sends the place's name (words only, never the screenshot) to Apple Maps.</li>
 <li><b>Weather.</b> For weather-based suggestions the app asks Apple's WeatherKit for the forecast at your location.</li>
 <li><b>iCloud sync and sharing (optional, off by default).</b> If you turn on sync, your tiles are stored in your own private iCloud account through Apple's CloudKit. Boards and tile roulette games you share are visible only to the people you invite. We cannot read your iCloud data.</li>
-<li><b>Smart mode (Magpie Plus, optional, off by default).</b> When you turn it on, a screenshot that the phone could not read well is sent with the text read from it, over an encrypted connection, to our server. The server passes it to Anthropic's Claude model, returns the result to your phone and keeps nothing: the image and text are not stored or logged. Anthropic processes the request under its commercial terms, which do not allow it to train models on it. The private-screenshot filter still runs first, so skipped screenshots are never sent. To check your subscription and keep usage fair, the server also receives your App Store transaction record and keeps a count of requests against its anonymous transaction number.</li>
+<li><b>Smart mode (Magpie Plus, optional, off by default).</b> Smart mode reads a screenshot more closely with Apple Intelligence, the language model built into your iPhone. Everything happens on the phone: no screenshot, text or result is sent to us or to anyone else, and Smart mode needs no internet connection. It works on iPhones that support Apple Intelligence, with Apple Intelligence turned on. The private-screenshot filter still runs first, so skipped screenshots are never read.</li>
 </ul>
 
 <h2>Optional permissions</h2>
@@ -63,7 +63,7 @@ p,li{margin:0 0 12px}.soft{color:var(--soft)}a{color:var(--accent)}nav{margin:0 
 <p>Magpie Plus is sold through Apple's App Store. Payment details are handled only by Apple; we never see them. You can manage or cancel the subscription in your App Store account settings.</p>
 
 <h2>Services we use</h2>
-<p>Apple provides photos, maps, weather, iCloud, notifications, speech recognition and in-app purchases; see the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. Smart mode runs on Cloudflare (hosting) and Anthropic (the reading model); see the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> and the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.</p>
+<p>Apple provides photos, maps, weather, iCloud, notifications, speech recognition and in-app purchases; see the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
 
 <h2>Deleting your information</h2>
 <p>Deleting the app removes everything it stored on your iPhone. If you turned on iCloud sync, you can remove the synced copy in iOS Settings → your name → iCloud → Manage Storage. We hold no account or copy of your screenshots, so there is nothing else to delete; for any question, write to us.</p>
