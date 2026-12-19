@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://maulikam.github.io/pip-and-quill/sitemap.xml
 Sitemap: https://maulikam.github.io/us-two/sitemap.xml
 Sitemap: https://maulikam.github.io/magpie/sitemap.xml
